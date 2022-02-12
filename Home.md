@@ -1,1 +1,1 @@
-Welcome to the iFlutter wiki!
+1、右侧使用说明中，所引用的图片位于项目 `configs` 文件夹中，如无法加载，可下载后查看；
